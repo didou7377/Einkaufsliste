@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.npmrc
+.env
+.env.*
+test-results*/
+playwright-report/
+blob-report/
+coverage/
+.DS_Store
+*.log
+lighthouse-report.json

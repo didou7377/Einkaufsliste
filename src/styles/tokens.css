@@ -1,0 +1,65 @@
+:root {
+  color-scheme: light;
+
+  --color-bg: #e6eaee;
+  --color-surface: #ffffff;
+  --color-surface-pressed: #d7dde3;
+  --color-text: #3b1838;
+  --color-text-muted: #685965;
+  --color-border: #c8d0d8;
+  --color-primary: #3b1838;
+  --color-primary-pressed: #2a1128;
+  --color-on-primary: #ffffff;
+  --color-accent: #f5a623;
+  --color-accent-pressed: #d98b0a;
+  --color-on-accent: #3b1838;
+  --color-interactive: var(--color-primary);
+  --color-interactive-pressed: var(--color-primary-pressed);
+  --color-on-interactive: var(--color-on-primary);
+  --color-danger: #c53030;
+  --color-danger-pressed: #a82828;
+  --color-on-danger: #ffffff;
+  --color-backdrop: rgb(0 0 0 / 0.35);
+  --color-toast: #3b1838;
+  --color-on-toast: #ffffff;
+  --color-toast-action: #f5a623;
+  --shadow-raised: 0 1px 2px rgb(59 24 56 / 0.08), 0 4px 16px rgb(59 24 56 / 0.08);
+
+  --radius-card: 14px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --touch-min: 44px;
+  --card-min-height: 64px;
+  --row-height: 56px;
+  --content-max-width: 560px;
+
+  --font-system: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-size-body: 17px;
+  --font-size-small: 15px;
+  --font-size-title-large: 34px;
+  --font-size-title: 17px;
+
+  --duration-fast: 150ms;
+  --duration-medium: 200ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-medium: 0ms;
+  }
+}
