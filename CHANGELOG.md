@@ -4,8 +4,8 @@
 
 ### Veröffentlichung
 
-- Öffentliches GitHub-Repository `didou7377/Einakufsliste` eingerichtet.
-- GitHub-Pages-Workflow ergänzt, der die App nach jedem Push auf `main` mit Node.js 22 baut und unter `https://didou7377.github.io/Einakufsliste/` veröffentlicht.
+- Öffentliches GitHub-Repository `didou7377/Einkaufsliste` eingerichtet.
+- GitHub-Pages-Workflow ergänzt, der die App nach jedem Push auf `main` mit Node.js 22 baut und unter `https://didou7377.github.io/Einkaufsliste/` veröffentlicht.
 - README um die öffentliche App-Adresse, Installation und den Hinweis auf ausschließlich lokale Einkaufsdaten ergänzt.
 
 ### Gestaltung

@@ -4,7 +4,7 @@
 
 - [x] Oberfläche, Browser-Theme, PWA-Manifest und App-Icons auf die neue Farbpalette umstellen
 - [x] Liquid-Fill-Effekt am primären Button als interaktives Beispiel umsetzen
-- [x] Öffentliches Repository `didou7377/Einakufsliste` anlegen
+- [x] Öffentliches Repository `didou7377/Einkaufsliste` anlegen
 - [x] Automatische GitHub-Pages-Bereitstellung für `main` einrichten
 - [ ] GitHub-Pages-Adresse auf einem Smartphone öffnen und die Offline-Installation manuell prüfen
 

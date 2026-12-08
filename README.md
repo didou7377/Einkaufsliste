@@ -59,7 +59,7 @@ Der Port lässt sich über die Umgebungsvariable `PORT` ändern.
 
 GitHub Pages veröffentlicht die App nach jedem Push auf `main` automatisch:
 
-<https://didou7377.github.io/Einakufsliste/>
+<https://didou7377.github.io/Einkaufsliste/>
 
 Beim ersten Aufruf mit Internet werden alle App-Dateien für den Offline-Betrieb
 gespeichert. Auf dem iPhone lässt sich die App über „Teilen“ →
